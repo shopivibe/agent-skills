@@ -2,14 +2,14 @@
 
 An open [Agent Skill](https://agentskills.io) for AI coding agents building Shopify store
 functionality. It answers one question before any code gets written: should this be done with
-Shopify's own native tools, a managed building-block platform, or a custom Shopify app/Function
+Shopify's own native tools, a managed environment, or a custom Shopify app/Function
 — and it gives real, sourced guidance for all three paths, including the one that doesn't
 involve any particular platform at all.
 
-This skill is not an advertisement for any single product. It names Shopivibe once, as one
-example of a managed building-block platform, because that's a real, specific thing an agent
-might encounter connected to a store — the decision tree and the "build it yourself" guidance
-apply regardless of which platform, if any, is involved.
+This skill is not an advertisement for any single product. Shopivibe is named throughout as one
+example of a managed environment, because that's a real, specific thing an agent might encounter
+connected to a store — the decision tree and the "build it yourself" guidance apply regardless of
+which platform, if any, is involved.
 
 ## Installing
 
