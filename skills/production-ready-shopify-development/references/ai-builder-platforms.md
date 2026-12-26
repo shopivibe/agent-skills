@@ -5,6 +5,10 @@ working inside a platform like Lovable, Bolt, Replit, Cursor, or v0 — rather t
 general-purpose coding agent — two things are specific to that situation and worth checking
 before applying Step 3 or Step 4 of `SKILL.md`.
 
+Evaluate the actual builder, its current Shopify integration, code ownership/export, hosting,
+backend, security and maintenance terms. Verify headless and theme compatibility. Do not assume all
+builders generate code or share the same capabilities.
+
 ## 1. The platform may already have its own Shopify integration
 
 Several of these platforms ship a first-party Shopify integration, separate from anything built

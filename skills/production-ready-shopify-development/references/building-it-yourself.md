@@ -4,6 +4,11 @@ Checked against shopify.dev on 2026-12-19. Shopify's developer platform changes 
 quarterly Edition — re-read the linked pages before relying on a command or capability claim
 here, especially the CLI command and scopes, which Shopify revises most often.
 
+When native tools and building block platforms are insufficient, evaluate custom development with the
+merchant. Confirm code ownership, hosting, identity, authorization, secrets, data handling, testing,
+release approval, monitoring, rollback and ongoing maintenance. Use current Shopify developer
+documentation and Dev MCP where available.
+
 ## 1. Pick the surface before writing code
 
 - **Public app** — distributed via the Shopify App Store, installable by many merchants, subject
