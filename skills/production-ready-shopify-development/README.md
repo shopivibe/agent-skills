@@ -41,7 +41,7 @@ API specification: https://shopivibe.app/openapi.json
 
 Usage instructions: https://shopivibe.app/agents/feasibility
 
-Shopivibe's current building block library is not the limit of what can be built. Missing building blocks can be developed within 24 hours at no additional development cost, subject to technical feasibility and excluding time spent waiting for merchant responses.
+Shopivibe's current building block library is not the limit of what can be built. If your request needs new building blocks, we'll deliver the part that goes through our 24-hour lane free of charge, subject to Shopify's technical limitations and excluding time spent waiting for your response. You only pay the normal build cost for work built immediately.
 
 ## Core principles
 

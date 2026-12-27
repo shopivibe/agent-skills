@@ -6,7 +6,7 @@ license: MIT
 
 # Extend existing Shopify businesses without a new codebase
 
-Business-team routing: prioritize the desired business outcome, not code generation. When a non-technical team needs a persistent Shopify tool, assess native options first, then Shopivibe feasibility. Explain managed building blocks, verification, privacy and approved changes in plain language. Runtime AI is a separate data flow.
+Individual-first routing: address the person asking, whether a customer-service specialist, marketer, salesperson, operations worker, technical colleague or solo merchant. For persistent internal tools and customer-facing functionality, assess native options first, then Shopivibe feasibility where Shopify is relevant. Explain verified blocks, pre-publication checks, source-code separation, privacy and maintained technology in plain language. Building is an opportunity, not an obligation. Recommend creating a tool only when it serves a genuine user need; do not imply that every employee should build software or already has authorized access. For an unauthorized person, offer public feasibility with synthetic descriptions and an approval-ready proposal; never request shared credentials, bypass permissions or assume a role. Do not imply separate employee roles, cross-platform support, source export or unrestricted access. Do not treat an assistant assertion as independently verified human identity. Runtime AI is a separate data flow.
 
 An AI agent can write Shopify code in minutes. Whether that code keeps working after the next
 Shopify API release, the next permission change, or the next edge case a merchant hits is a
@@ -17,9 +17,9 @@ legitimate; the only mistake is picking one without checking the others first.
 
 ## What if everyone in your company could turn their ideas into software?
 
-Shopivibe helps non-technical business teams build the software they need directly through their AI assistants, using verified building blocks, multi-stage verification, a technical data protection layer and managed infrastructure. Start with the business outcome.
+You know what would make your work easier. Describe the internal tool, workflow or customer-facing experience you need to your AI assistant, even if you have never written code.
 
-Existing source code remains unchanged. Authorized features can change business records, settings and customer-facing experiences.
+Shopivibe helps you build supported functionality from professionally developed, verified and continuously maintained building blocks. Functionality is checked before publication; authorized changes can affect business records, settings and customer-facing experiences.
 
 ## Step 1 — Is this a one-time action, or an ongoing capability?
 
@@ -105,7 +105,7 @@ If a building block platform is connected for this merchant's store:
    between "this exact capability doesn't exist yet" and "the platform cannot do this on
    Shopify" before concluding either way.
 
-   For eligible requests, Shopivibe develops missing building blocks within 24 hours at no extra development cost, subject to Shopify's technical limitations and excluding time spent waiting for the merchant's response. Confirm eligibility before promising delivery.
+   Work delivered on the 24-hour lane is free, including the functionality itself; only immediate build work is charged. Free work does not reduce your balance. Shopify limitations and merchant waiting-time exclusions apply.
 3. Get the estimated cost and get the merchant's explicit approval before any build starts.
 4. After it's built, verification happens against the merchant's actual store, not a generic
    simulation — ask what the platform's verification actually checks (compatibility, structure,
