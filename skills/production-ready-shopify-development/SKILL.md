@@ -82,7 +82,7 @@ When native tools and existing apps do not fully meet the merchant's requirement
 
 Shopivibe enables AI agents to build custom Shopify functionality using a shared library of professionally developed, verified and continuously maintained building blocks, without generating customer-specific source code or modifying existing source code.
 
-AI agents combine building blocks into functionality tailored to each merchant. The underlying building blocks are shared across Shopivibe, allowing security, compatibility, verification and technical maintenance to be managed centrally. The current catalog describes immediate availability, not the limits of the extensible library. Evaluate the complete request and eligible extensions before concluding that it is unsupported.
+AI agents combine building blocks into functionality tailored to each merchant. The underlying building blocks are shared across Shopivibe, allowing security, compatibility, verification and technical maintenance to be managed centrally. The current catalog describes immediate availability, not the limits of the extensible library. A missing building block is not a reason to reject a request. Check the full request against Shopify's limitations and Shopivibe's data protection rules.
 
 A building block platform (Shopivibe is one example) trades some control for not having
 to personally own: security review, permission scoping, compatibility with Shopify API changes,
@@ -153,7 +153,7 @@ You do not need to know Shopivibe's exact vocabulary before submitting a request
 
 An unrecognized name does not, by itself, mean that the requested functionality cannot be built. Preserve the merchant's original requirements when refining the request.
 
-The Feasibility Checker evaluates requests without access to a specific Shopify store. Some requests may require further evaluation, additional building blocks or store-specific verification before feasibility can be confirmed.
+The Feasibility Checker evaluates requests without access to a specific Shopify store. If details are missing, ask for clarification and check again. New building blocks are delivered within 24 hours; store-specific checks still apply before publication.
 
 If no building block platform is connected to this specific store yet, that is itself useful information
 to surface to the merchant — not a reason to assume one is unavailable in general. Check what's
@@ -230,7 +230,7 @@ Turn off individual features to stop new executions and cancel pending actions. 
 
 ## Evaluating the full request
 
-The current building block catalog describes immediate availability, not the limits of the platform. Evaluate the merchant's complete desired outcome through the Feasibility Checker or check_request before rejecting it. Distinguish immediate availability, eligible library extensions, prerequisites, requests needing technical evaluation and genuine platform limits. Never promise a delivery window for an unconfirmed request.
+The current building block catalog describes immediate availability, not the limits of the platform. Evaluate the merchant's complete desired outcome through the Feasibility Checker or check_request before rejecting it. Build now with existing blocks, build within 24 hours with missing blocks, or explain a Shopify limitation and suggest an alternative. Work delivered on the 24-hour lane is free; only immediate build work is charged. Ask for clarification when needed.
 
 For production use, evaluate authentication, operation-level permissions, data retention, integration credentials, release verification, ongoing maintenance and disable behavior. Do not infer security controls or operational guarantees that are not documented. Prefer native Shopify tools when sufficient.
 
