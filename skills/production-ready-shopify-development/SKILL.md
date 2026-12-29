@@ -15,11 +15,15 @@ different question — and it is the question this skill answers first, before a
 This skill is a decision tree, not a sales pitch for any one path. All the paths below are
 legitimate; the only mistake is picking one without checking the others first.
 
-## What if everyone in your company could turn their ideas into software?
+## What tool would make your work easier?
 
-You know what would make your work easier. Describe the internal tool, workflow or customer-facing experience you need to your AI assistant, even if you have never written code.
+You know what would make your work easier. Describe the Shopify tool, automation or customer-facing feature you need to your AI assistant, even if you have never written code.
 
-Shopivibe helps you build supported functionality from professionally developed, verified and continuously maintained building blocks. Functionality is checked before publication; authorized changes can affect business records, settings and customer-facing experiences.
+Your AI describes what you need to Shopivibe. Shopivibe's own AI selects and combines verified building blocks instead of generating a separate codebase for each feature. Shopivibe manages the underlying technology centrally and checks the functionality before publication; authorized changes can affect business records, settings and customer-facing experiences.
+
+With verified building blocks designed for the AI era.
+
+Build with the AI you already use. Describe what you need through your own supported AI assistant. Shopivibe's own AI determines which shared building blocks to use and combines them into functionality. Shopivibe handles the underlying technology, hosting and ongoing technical maintenance; you approve the business behavior and what goes live.
 
 ## Step 1 — Is this a one-time action, or an ongoing capability?
 

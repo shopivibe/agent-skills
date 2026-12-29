@@ -41,7 +41,7 @@ API specification: https://shopivibe.app/openapi.json
 
 Usage instructions: https://shopivibe.app/agents/feasibility
 
-Shopivibe's current building block library is not the limit of what can be built. If your request needs new building blocks, we'll deliver the part that goes through our 24-hour lane free of charge, subject to Shopify's technical limitations and excluding time spent waiting for your response. You only pay the normal build cost for work built immediately.
+Shopivibe's current building block library is not the limit of what can be built. If your request is eligible for the 24-hour lane because new building blocks are needed, the part delivered through that lane, including the resulting functionality, is free and does not reduce your balance. You only pay for work built immediately. Shopify's technical limitations apply; time spent waiting for your response is excluded. When check_request answers available_within_24_hours, that part is delivered through the 24-hour lane.
 
 ## Core principles
 
