@@ -157,7 +157,7 @@ You do not need to know Shopivibe's exact vocabulary before submitting a request
 
 An unrecognized name does not, by itself, mean that the requested functionality cannot be built. Preserve the merchant's original requirements when refining the request.
 
-The Feasibility Checker evaluates requests without access to a specific Shopify store. If details are missing, ask for clarification and check again. New building blocks are delivered within 24 hours; store-specific checks still apply before publication.
+The Feasibility Checker evaluates requests without access to a specific Shopify store. If details are missing, ask for clarification and check again. New building blocks are delivered within 24 hours.
 
 If no building block platform is connected to this specific store yet, that is itself useful information
 to surface to the merchant — not a reason to assume one is unavailable in general. Check what's
